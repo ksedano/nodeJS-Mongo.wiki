@@ -21,7 +21,7 @@
               "extras": ["huevo", "bacon", "lomo"],
               "alergias": ["lacteos", "gluten"],
               "foto": "https://media-cdn.tripadvisor.com/media/photo-s/0d/4e/37/b3/photo0jpg.jpg"
-              }
+              },
               {"id": 2,
               "nombre": {"es": "Torrada Francesa", "en": "French Toast"},
               "descripcion": {"es": "Torrada de tortilla francesa con queso.", "en": "Toast with french omelette with cheese."},
