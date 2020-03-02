@@ -13,12 +13,22 @@
               {dow: 5, inicio: "06:30", fin: "01:00"},
               {dow: 6, inicio: "06:30", fin: "01:00"}],
   "categorias": ["Mediterránea", "Española"],
-  productos: {nombre: {es: "Torrada Andaluza"}, {en: "Andalusian Toast"},
+  productos: {id: 0001,
+              nombre: {es: "Torrada Andaluza"}, {en: "Andalusian Toast"},
               descripcion: {es: "Torrada de lomo, bacon y queso."}, {en: "Toast with tenderloin, bacon and cheese."},
               categorias: ["Mediterránea", "Española"],
               precio: 8.50,
               extras: ["huevo", "bacon", "lomo"],
               alergias: ["lacteos", "gluten"],
               foto: "https://media-cdn.tripadvisor.com/media/photo-s/0d/4e/37/b3/photo0jpg.jpg"
-              }  
+              }
+              {id: 0002,
+              nombre: {es: "Torrada Francesa"}, {en: "French Toast"},
+              descripcion: {es: "Torrada de tortilla francesa con queso."}, {en: "Toast with french omelette with cheese."},
+              categorias: ["Francesa"],
+              precio: 6.50,
+              extras: ["huevo", "bacon", "lomo"],
+              alergias: ["lacteos", "gluten"],
+              foto: "https://media-cdn.tripadvisor.com/media/photo-s/08/56/44/0a/torrada-de-tortilla-francesa.jpg"
+              }
 }
