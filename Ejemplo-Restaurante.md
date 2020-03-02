@@ -25,7 +25,7 @@
               {id: 0002,
               nombre: {es: "Torrada Francesa"}, {en: "French Toast"},
               descripcion: {es: "Torrada de tortilla francesa con queso."}, {en: "Toast with french omelette with cheese."},
-              categorias: ["Francesa"],
+              categorias: ["Mediterránea","Francesa"],
               precio: 6.50,
               extras: ["huevo", "bacon", "lomo"],
               alergias: ["lacteos", "gluten"],
