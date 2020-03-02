@@ -12,7 +12,13 @@
               {dow: 4, inicio: "06:30", fin: "17:30"},
               {dow: 5, inicio: "06:30", fin: "01:00"},
               {dow: 6, inicio: "06:30", fin: "01:00"}],
-  "categorias": ["casera", "brasa", "tapas"],
-  productos: [
-  ]
+  "categorias": ["Mediterránea", "Española"],
+  productos: {nombre: {es: "Torrada Andaluza"}, {en: "Andalusian Toast"},
+              descripcion: {es: "Torrada de lomo, bacon y queso."}, {en: "Toast with tenderloin, bacon and cheese."},
+              categorias: ["Mediterránea", "Española"],
+              precio: 8.50,
+              extras: ["huevo", "bacon", "lomo"],
+              alergias: ["lacteos", "gluten"],
+              foto: "https://media-cdn.tripadvisor.com/media/photo-s/0d/4e/37/b3/photo0jpg.jpg"
+              }  
 }
